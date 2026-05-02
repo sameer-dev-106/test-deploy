@@ -11,5 +11,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sameer-dev-106/test-deploy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sameer-dev-106/test-deploy/issues"
+  },
+  "homepage": "https://github.com/sameer-dev-106/test-deploy#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
